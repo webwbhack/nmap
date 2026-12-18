@@ -6,7 +6,7 @@
 ![Plataforma](https://img.shields.io/badge/plataforma-Debian%20%2F%20Kali-orange)
 ![Licencia](https://img.shields.io/badge/licencia-MIT-green)
 
-Escáner todo en uno construido sobre `nmap`, pensado para Kali Linux. Menú de 7 columnas que ejecuta el escaneo en el momento: reconocimiento, puertos, servicios, versiones, vulnerabilidades, recolección web, dominios y DNS, cloud (AWS/VPS/Azure/GCP), bases de datos, contenedores, paneles de administración, cámaras IP e IoT.
+Escáner todo en uno construido sobre `nmap`, pensado para Kali Linux. Menú de 2 columnas que ejecuta el escaneo en el momento: reconocimiento, puertos, servicios, versiones, vulnerabilidades, recolección web, dominios y DNS, cloud (AWS/VPS/Azure/GCP), bases de datos, contenedores, paneles de administración, cámaras IP e IoT.
 
 **Autor y programador: webwbhack**
 
